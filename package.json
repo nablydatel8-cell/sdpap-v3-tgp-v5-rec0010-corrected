@@ -1,6 +1,6 @@
 {
-  "name": "@nablydatel8-cell/sdpap-v3-tgp-v5-rec0010",
-  "version": "1.0.2",
+  "name": "@nablydatel8-cell/sdpap-v3-tgp-v5-rec0010-corrected",
+  "version": "1.0.0",
   "description": "Corrected and annotated REC-0010 specification with the original preserved for comparison",
   "license": "SEE LICENSE IN README.md",
   "main": "index.js",
