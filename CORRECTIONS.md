@@ -49,3 +49,17 @@ This repository keeps the original project unchanged under `README.original.md` 
 **Problem:** A project description is not an engineering result or a legal determination of prior art. Patent validity and freedom to operate require legal analysis and evidence.
 
 **Correction:** The corrected README removes the unsupported invalidation statement and leaves legal review outside the repository's technical claims.
+
+## 6. Power-converter figures were mixed with speculative device physics
+
+**Original text:** A 50 kHz resonant power-converter loss budget and checkpoints appeared adjacent to CNTFET and rare-earth/spintronic device claims, with no clear boundary between the systems.
+
+**Problem:** A low-frequency power-converter model does not verify a 85–120 GHz memory or spintronic device, and a power budget does not establish a semiconductor switching mechanism. The listed arithmetic can sum correctly while the model, term definitions, and measurements remain unverified.
+
+**Correction:** The README labels Sections 3–4 as source-reported 50 kHz power-electronics data and explicitly separates them from candidate CMOS/RRAM and experimental device research. It calls the sum an arithmetic check only and records the source figures as unverified, not as reproduced measurements.
+
+## 7. Formula notation and thermal calibration were ambiguous
+
+**Original text:** Loss terms used inconsistent names, switching-device commutation was called “keys,” and a thermal calibration expression omitted units and did not clearly define the measured path.
+
+**Correction:** The README uses consistent Latin-letter variable names and SI units, identifies driver and switching-device commutation, copper skin/proximity effects, and dielectric loss tangent $\tan\delta$. It states $R_{\mathrm{th}} = \Delta T/P_{\mathrm{heat}}$ in K/W and $P_{\mathrm{heat}} = \Delta T/R_{\mathrm{th}}$, and notes that these equations do not by themselves distinguish radiation from convection or conduction.
